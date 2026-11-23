@@ -140,91 +140,91 @@
       "enabled": true
     },
     {
-      "id": "complex_leto",
+      "id": "complex_leto_saratov",
       "category_id": "new_buildings",
       "phrase": "жк лето",
       "enabled": true
     },
     {
-      "id": "complex_legenda",
+      "id": "complex_legenda_saratov",
       "category_id": "new_buildings",
       "phrase": "жк легенда",
       "enabled": true
     },
     {
-      "id": "complex_myata",
+      "id": "complex_myata_saratov",
       "category_id": "new_buildings",
       "phrase": "жк мята",
       "enabled": true
     },
     {
-      "id": "quarter_myata",
+      "id": "quarter_myata_saratov",
       "category_id": "new_buildings",
       "phrase": "квартал мята",
       "enabled": true
     },
     {
-      "id": "complex_ilyinsky",
+      "id": "complex_ilyinsky_saratov",
       "category_id": "new_buildings",
       "phrase": "жк ильинский",
       "enabled": true
     },
     {
-      "id": "complex_ilyinsky_4",
+      "id": "complex_ilyinsky_4_saratov",
       "category_id": "new_buildings",
       "phrase": "жк ильинский-4",
       "enabled": true
     },
     {
-      "id": "complex_tsaritsynsky_iv",
+      "id": "complex_tsaritsynsky_iv_saratov",
       "category_id": "new_buildings",
       "phrase": "жк царицынский IV",
       "enabled": true
     },
     {
-      "id": "complex_era",
+      "id": "complex_era_saratov",
       "category_id": "new_buildings",
       "phrase": "жк эра",
       "enabled": true
     },
     {
-      "id": "complex_vega",
+      "id": "complex_vega_saratov",
       "category_id": "new_buildings",
       "phrase": "жк вега",
       "enabled": true
     },
     {
-      "id": "complex_garmoniya",
+      "id": "complex_garmoniya_saratov",
       "category_id": "new_buildings",
       "phrase": "жк гармония",
       "enabled": true
     },
     {
-      "id": "complex_siyay_gorod",
+      "id": "complex_siyay_gorod_saratov",
       "category_id": "new_buildings",
       "phrase": "жк сияй-город",
       "enabled": true
     },
     {
-      "id": "complex_bulgakovsky_park",
+      "id": "complex_bulgakovsky_park_saratov",
       "category_id": "new_buildings",
       "phrase": "жк эко-квартал булгаковский парк",
       "enabled": true
     },
     {
-      "id": "complex_english_park",
+      "id": "complex_english_park_saratov",
       "category_id": "new_buildings",
       "phrase": "жк английский парк",
       "enabled": true
     },
     {
-      "id": "complex_jamaica",
+      "id": "complex_jamaica_saratov",
       "category_id": "new_buildings",
       "phrase": "жк ямайка",
       "enabled": true
     },
     {
-      "id": "complex_egoist",
+      "id": "complex_egoist_saratov",
       "category_id": "new_buildings",
       "phrase": "жк эгоист",
       "enabled": true
@@ -374,7 +374,7 @@
       "enabled": true
     },
     {
-      "id": "rural_mortgage_saratov_region",
+      "id": "rural_mortgage_saratov",
       "category_id": "mortgage",
       "phrase": "сельская ипотека саратовская область",
       "enabled": true
